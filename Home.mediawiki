@@ -10,6 +10,7 @@ nest/server/config/session.json
 memcache ip，端口
 
 nest/server/config/virtual_host.json
+
 域名对应的app文件夹
 
 
