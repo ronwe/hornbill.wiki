@@ -13,6 +13,10 @@
 
 服务配置见 [配置.md](配置.md)
 默认端口6001 
+### 2017.4.11
+在controller bridgeMuch之前调用this.autoGenMock(true) ，且注册了this.bridgeMocks，当mock数据不存在时会从接口读取一次自动创建，后面会模拟接口返回（包括数据和延时），用来离线调试应用
+
+this.autoGenMock(true)
 ### 2017.4.6 
 增加cluster多进程启动方式
 	
