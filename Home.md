@@ -11,9 +11,9 @@
 		,'configPath' : path.resolve(__dirname,'config') //设置配置主目录，扩展框架内置配置
 	})
 
-服务配置见 [配置.md](配置.md)
-模版用法建 [模版](模版)
-默认端口6001 
+   服务配置见 [配置.md](配置.md)
+   模版用法见 [模版](模版)
+   默认端口6001 
 
 ### 2017.4.12
 1. 支持json api(发送 accept为application/json的post请求 可自动解析php内容)；
